@@ -13,7 +13,40 @@ html, body{
 }
 
 main{
-    height: 100vh;
     position: relative;
-    background-color: green;
+    height: 100vh;
+    background-image: linear-gradient(to top, #183860, #231b31);
+}
+section#telefone{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    height: 627px;
+    width: 311px;
+    background: url(imagens/frame-iphone.png) no-repeat;
+}
+section#social{
+    text-align: right;
+}
+section#social img{
+    width: 50px;
+    margin: 10px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    box-sizing: border-box;
+}
+
+section#social img:hover {
+    border: 2px solid rgb(255, 255, 255);
+    transition: border .1s;
+}
+
+iframe#tela{
+    position: relative;
+    top: 79px;
+    left: 22px;
+    width: 268px;
+    height: 473px;
 }
