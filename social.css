@@ -11,9 +11,16 @@
     }
     img{
         width: 100vw;
+        position: absolute;
+        top: 2px;
+        left: -3px;
     }
 
     a{
+        position: relative;
+        top: 1320px;
+        left: -22px;
+        width: 98vw;
         display: block;
         background-color: darkred;
         padding: 20px;
